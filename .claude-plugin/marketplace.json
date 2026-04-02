@@ -1,0 +1,17 @@
+{
+  "name": "rr-skills",
+  "owner": { "name": "Reality Research", "email": "mack@realityresearch.studio" },
+  "plugins": [
+    {
+      "name": "rr-skills",
+      "description": "Production AI skills built from real client work. Video, content, research, strategy.",
+      "source": "./",
+      "skills": [
+        "./skills/autoclip",
+        "./skills/audience-finder",
+        "./skills/competitive-radar",
+        "./skills/content-engine"
+      ]
+    }
+  ]
+}
