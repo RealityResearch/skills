@@ -1,6 +1,6 @@
 # Reality Research Skills
 
-Open source AI tools built from real client work. Free forever.
+Production AI tools. Open source. Free forever.
 
 ## Install
 
